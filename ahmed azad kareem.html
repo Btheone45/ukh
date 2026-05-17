@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UKH Cine</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-light">
+
+<div class="container-fluid">
+  <div class="row flex-row-reverse">
+
+    <!-- Sidebar (NOW RIGHT) -->
+    <div class="col-md-2 bg-black p-2 min-vh-100">
+      <h4 class="text-warning">UKH Cine</h4>
+      <ul class="nav flex-column mt-4">
+        <li class="nav-item"><a class="nav-link text-light" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Movies</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Series</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Trending</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="#">Favorites</a></li>
+        <li class="nav-item"><a class="nav-link text-warning" href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="col-md-10 p-4">
+
+      <div id="movieCarousel" class="carousel slide mb-5">
+        <div class="carousel-inner">
+          <div class="carousel-item1 active">
+            <img src="4.jpeg" class="d-block w-100 rounded" style="height:300px;">
+          </div>
+          <div class="carousel-item">
+            <img src="3.jpeg" class="d-block w-100 rounded" style="height:300px;">
+          </div>
+        </div>
+      </div>
+
+      <h4 class="mb-3">Now Showing</h4>
+      <table class="table table-dark table-bordered text-center">
+        <thead>
+          <tr>
+            <th>Poster</th>
+            <th>Movie Name</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="1.jpg" width="80"></td>
+            <td>Scarface</td>
+            <td><button class="btn btn-warning btn-sm">Watch</button></td>
+          </tr>
+          <tr>
+            <td><img src="2.webp" width="40"></td>
+            <td>Inception</td>
+            <td><button class="btn btn-warning btn-sm">Watch</button></td>
+          </tr>
+          <tr>
+            <td><img src="3.jpeg" width="80"></td>
+            <td>Fight Club</td>
+            <td><button class="btn btn-warning btn-sm">Watch</button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h4 class="mt-5 mb-3">Top Rated</h4>
+      <div class="row">
+
+        <div class="col-md-6">
+          <div class="card bg-secondary mb-3">
+            <div class="row g-0">
+              <div class="col-4">
+                <img src="5.jpeg" class="img-fluid rounded-start">
+              </div>
+              <div class="col-8">
+                <div class="card-body">
+                  <h6>Cruella</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card bg-secondary mb-3">
+            <div class="row g-0">
+              <div class="col-4">
+                <img src="6.jpeg" class="img-fluid rounded-start">
+              </div>
+              <div class="col-8">
+                <div class="card-body">
+                  <h6>13 Hours</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center py-3 text-muted">
+        <small>&copy; 2026 UKH Cine website All rights reserved</small>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
